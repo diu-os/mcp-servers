@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue)](https://modelcontextprotocol.io)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
-[![Discord](https://img.shields.io/discord/YOUR_DISCORD_ID?color=7289da&label=Discord)](https://discord.gg/diu-os)
+[![Discord](https://img.shields.io/discord/YOUR_DISCORD_ID?color=7289da&label=Discord)](https://discord.gg/rXQDgpgaW8)
 
 > Model Context Protocol servers for the DIU OS platform — connect any LLM to quantum physics simulations, knowledge bases, and learning progress tracking.
 
@@ -604,6 +604,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 **Built for DIU OS — the Scientific Operating System**
 
-[Website](https://diu-os.org) · [Developer Portal](https://dev.diu-os.org) · [Discord](https://discord.gg/diu-os)
+[Website](https://diu-os.org) · [Developer Portal](https://dev.diu-os.org) · [Discord](https://discord.gg/rXQDgpgaW8)
 
 </div>
